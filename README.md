@@ -6,8 +6,8 @@ A brief description of how to execute the Python program (app.py) in your comput
 
 The user must have the following two files in the same directory on their computer.
 
-app.py: The main Python script for creating the web-based visualisation.
-highest_holywood_grossing_movies.csv: The data file referenced by the Python script.
+- app.py: The main Python script for creating the web-based visualisation.
+- highest_holywood_grossing_movies.csv: The data file referenced by the Python script.
 
 ## Execution instructions
 
@@ -19,13 +19,13 @@ The program uses pandas, numpy, plotly, dash, and scikit-learn. These can all be
 
 Open the terminal, navigate to the directory where the files are saved, and run the following command:
 
-pip install pandas numpy plotly dash scikit-learn
+- pip install pandas numpy plotly dash scikit-learn
 
 ### Step 2: Run the Python program
 
 Once the libraries are installed, they should execute the script using the python3 command (or just python if that's how their system is configured for Python 3).
 
-python3 app.py
+- python3 app.py
 
 ### Step 3: Access the application
 
